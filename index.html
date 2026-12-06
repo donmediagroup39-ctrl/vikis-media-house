@@ -27,6 +27,76 @@
     @media(max-width:650px){.desk-directory{grid-template-columns:repeat(2,minmax(0,1fr))}.desk-directory a{padding:13px 10px;font-size:15px}.info-grid{grid-template-columns:1fr}.utility .wrap{font-size:8px;letter-spacing:.1em}.utility-right{display:none}.mast .wrap{min-height:82px}.brandmark{width:45px;height:45px}.brand{gap:11px}.brandname{font-size:17px}.brandtag{font-size:7px;letter-spacing:.18em}.mast-note{display:none}.navrow{min-height:48px;gap:12px}.edition{display:none}.navlinks{justify-content:flex-start;gap:17px}.navlinks a{font-size:9px}.search-toggle{padding-left:12px;font-size:9px}.dailybar .wrap{min-height:38px}.daily-label{font-size:8px;padding:5px 7px}.daily-items{gap:15px}.daily-items a{font-size:11px}.hero-wrap{padding:16px 0}.hero-kicker{font-size:8px}.hero-grid{grid-template-columns:1fr;gap:10px}.lead{min-height:460px}.lead-content{padding:24px}.lead h1{font-size:clamp(42px,11vw,62px)}.lead p{font-size:13px}.hero-side{grid-template-columns:1fr 1fr;grid-template-rows:none;gap:10px}.sidefeature{min-height:180px}.sidecopy{padding:13px}.sidecopy h2{font-size:19px}.section{padding:36px 0}.sectionhead{align-items:start}.sectionhead p{display:none}.news-intro{align-items:start;flex-direction:column;gap:7px}.cards{gap:11px}.story-image{height:150px}.story-body{padding:13px}.story h3{font-size:18px}.story p{font-size:11px}.story-source{font-size:8px}.story-type{display:none}.desks{gap:8px}.desk{min-height:135px;padding:15px}.desk h3{font-size:19px;margin-top:21px}.desk p{font-size:9px}.video-feature{grid-template-columns:1fr;gap:0}.video-frame{min-height:0}.video-copy{padding:23px}.video-copy h3{font-size:30px}.video-picks{grid-template-columns:1fr;gap:9px;margin-top:11px}.video-pick{min-height:95px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:190px 125px}.gallery figure:first-child{grid-column:1/-1;grid-row:auto}.gallery figure:nth-child(4){display:none}.standards .wrap{grid-template-columns:1fr;gap:5px}.footgrid{grid-template-columns:1fr 1fr;gap:22px}.footgrid>div:first-child{grid-column:1/-1}.footdesc{max-width:unset}.footnote{display:block;line-height:1.8}}
     @media(max-width:390px){.cards{grid-template-columns:1fr}.story-image{height:190px}.hero-side{grid-template-columns:1fr}.sidefeature{min-height:190px}.daily-items a{font-size:10px}.filters{gap:5px}.filter{padding:7px 10px;font-size:8px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+    /* Editorial refinement */
+    :root{--wrap:1280px;--paper:#f7f8f6;--ink:#17231c;--line:#e6e9e4}
+    body{font-family:Inter,"Segoe UI",Arial,sans-serif;background:var(--paper);line-height:1.65}
+    .utility{font-size:9px;letter-spacing:.13em}
+    .mast{background:linear-gradient(115deg,#123d2a 0%,#0b291d 74%);border-bottom:2px solid #d4af37}
+    .mast .wrap{min-height:116px}
+    .brand{gap:17px}.brandmark{width:64px;height:64px}
+    .brandname{font-size:25px;letter-spacing:.09em}
+    .brandtag{font-size:9px;letter-spacing:.22em}
+    .mast-note{font-size:18px;letter-spacing:.01em}
+    .navshell{box-shadow:0 3px 12px #0b291d0a}
+    .navrow{min-height:58px;gap:18px}
+    .navlinks{gap:clamp(10px,1.25vw,20px)}
+    .navlinks a{font-size:9px;letter-spacing:.1em}
+    .dailybar{background:#f0eee5;border-bottom-color:#e1dfd4}
+    .dailybar .wrap{min-height:46px}
+    .daily-label{padding:7px 12px}
+    .hero-wrap{padding:34px 0 38px}
+    .hero-kicker{margin-bottom:15px;color:#667169;font-size:9px}
+    .hero-grid{gap:18px;grid-template-columns:minmax(0,1.7fr) minmax(300px,.78fr)}
+    .lead{min-height:510px;border-radius:2px}
+    .lead-content{padding:clamp(30px,4.4vw,64px)}
+    .lead h1{max-width:740px;line-height:1.02}
+    .hero-side{gap:18px}
+    .sidefeature{border-radius:2px}
+    .section{padding:60px 0}
+    .sectionhead{padding-bottom:18px;margin-bottom:27px}
+    .sectionhead h2{font-size:clamp(30px,3.2vw,42px)}
+    .sectionhead p{font-size:13px;line-height:1.6}
+    .news-intro{background:#fff;border:0;border-left:3px solid var(--gold);padding:13px 17px;margin-bottom:20px}
+    .news-intro p{font-size:13px;line-height:1.55}
+    .review-date{font-size:9px;letter-spacing:.1em}
+    .filter{font-size:9px;padding:9px 15px}
+    .cards{gap:22px}
+    .story{border-color:#e4e8e2;box-shadow:0 4px 16px #10251a07}
+    .story-image{height:220px}
+    .story-body{padding:20px}
+    .story h3{font-size:23px;line-height:1.16}
+    .story p{font-size:13px;line-height:1.65}
+    .story-source{font-size:9px}
+    .desk-directory{gap:14px}
+    .desk-directory a{padding:20px;font-size:19px}
+    footer{padding-top:52px}
+    @media(max-width:920px){.hero-grid{grid-template-columns:minmax(0,1.3fr) minmax(240px,.8fr)}.navlinks{gap:12px}.navlinks a{font-size:8px}.cards{gap:16px}.story-image{height:190px}}
+    @media(max-width:650px){
+      .wrap{width:min(100% - 32px,560px)}
+      .mast .wrap{min-height:78px}.brandmark{width:44px;height:44px}.brand{gap:10px}
+      .brandname{font-size:16px;letter-spacing:.08em}.brandtag{font-size:7px;letter-spacing:.13em}
+      .navrow{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:6px 8px;padding:10px 0}
+      .navlinks{grid-column:1;grid-row:1 / span 2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 8px;overflow:visible;align-items:center}
+      .navlinks a{white-space:normal;text-align:center;min-height:34px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid #edf0eb;font-size:8px;line-height:1.2;letter-spacing:.07em}
+      .nav-tools{grid-column:2;grid-row:1;align-self:start}.edition{display:none}
+      .search-toggle{border:1px solid #dfe6df;border-radius:2px;background:#fff;padding:8px 9px;font-size:8px}
+      .hero-wrap{padding:20px 0 24px}.hero-kicker{font-size:7px;letter-spacing:.11em}.hero-kicker span:last-child{display:none}
+      .hero-grid{grid-template-columns:1fr;gap:10px}.lead{min-height:405px}.lead-content{padding:22px}
+      .lead h1{font-size:clamp(37px,9vw,52px);max-width:560px}.lead p{font-size:13px}
+      .hero-side{grid-template-columns:1fr 1fr;grid-template-rows:none;gap:10px}.sidefeature{min-height:170px}.sidecopy{padding:13px}.sidecopy h2{font-size:18px}
+      .section{padding:42px 0}.sectionhead{gap:10px}.sectionhead h2{font-size:30px}.sectionhead p{display:none}
+      .news-intro{align-items:flex-start;flex-direction:column;gap:5px;padding:11px 13px}.news-intro p{font-size:12px}
+      .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.story-image{height:150px}.story-body{padding:13px}.story h3{font-size:18px}.story p{font-size:11px}.story-source{font-size:8px}
+      .story-top{align-items:flex-start;flex-direction:column;gap:2px}.category{font-size:7px}.story-date{font-size:8px}
+      .desk-directory{grid-template-columns:repeat(2,minmax(0,1fr))}.desk-directory a{font-size:15px;padding:13px 11px}
+      .footgrid{grid-template-columns:1fr 1fr;gap:20px}.footgrid>div:first-child{grid-column:1/-1}
+    }
+    @media(max-width:420px){
+      .wrap{width:calc(100% - 26px)}.navlinks{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 6px}
+      .lead{min-height:370px}.lead h1{font-size:clamp(35px,10vw,46px)}.hero-side{grid-template-columns:1fr}.sidefeature{min-height:160px}
+      .cards{grid-template-columns:1fr}.story-image{height:190px}.story-top{flex-direction:row;align-items:center}
+      .filters{gap:5px}.filter{padding:8px 10px;font-size:8px}
+    }
   </style>
 </head>
 <body>
@@ -73,7 +143,7 @@
 
     <section class="section white" id="newsroom"><div class="wrap">
       <div class="sectionhead"><div><span class="overline">The newsroom</span><h2>Stories worth your time.</h2></div><p>Curated links from named publishers. Open a source to read its full report and latest updates.</p></div>
-      <div class="news-intro"><p><strong>Our editors follow stories from trusted publishers. Open each source to read the full report.</p><span class="review-date">Sources checked · 5 Dec 2026</span></div>
+      <div class="news-intro"><p>Our editors follow stories from trusted publishers. Open each source to read the full report.</p><span class="review-date">Sources checked · 5 Dec 2026</span></div>
       <div class="filters" role="group" aria-label="Filter stories by desk">
         <button class="filter" data-filter="all" aria-pressed="true">All stories</button><button class="filter" data-filter="entertainment" aria-pressed="false">Entertainment</button><button class="filter" data-filter="nigeria" aria-pressed="false">Nigeria</button><button class="filter" data-filter="africa" aria-pressed="false">Africa</button><button class="filter" data-filter="world" aria-pressed="false">World</button>
       </div>
@@ -156,4 +226,5 @@
   </script>
 </body>
 </html>
+
 
