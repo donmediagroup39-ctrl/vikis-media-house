@@ -97,6 +97,10 @@
       .cards{grid-template-columns:1fr}.story-image{height:190px}.story-top{flex-direction:row;align-items:center}
       .filters{gap:5px}.filter{padding:8px 10px;font-size:8px}
     }
+    @media(max-width:650px){
+      .navlinks a[href="#desk-politics"],.navlinks a[href="#desk-business"],.navlinks a[href="#desk-sports"],.navlinks a[href="#desk-technology"],.navlinks a[href="#opinion"],.navlinks a[href="#about"],.navlinks a[href="#advertise"],.navlinks a[href="#contact"],.navlinks a[href="#entertainment"]{display:none}
+      .navlinks{grid-template-columns:repeat(3,minmax(0,1fr))}
+    }
   </style>
 </head>
 <body>
@@ -226,5 +230,6 @@
   </script>
 </body>
 </html>
+
 
 
